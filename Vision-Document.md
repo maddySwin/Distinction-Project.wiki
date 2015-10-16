@@ -21,9 +21,9 @@ High-level technical architecture being followed, and, if appropriate, any alter
 
 ####Release Plan:
 + Two sprints, therefore at least two major/milestone iterations
-1. Sprint 1 is one week long (week 11), expected completion date is 23/10/15
-2. Sprint 2 is one week long (week 12), expected completion date is 30/10/15
-3. Product at the end of sprint 2 will be considered the final product, therefore final release date is the 30/10/15
+* Sprint 1 is one week long (week 11), expected completion date is 23/10/15
+* Sprint 2 is one week long (week 12), expected completion date is 30/10/15
+* Product at the end of sprint 2 will be considered the final product, therefore final release date is the 30/10/15
 
 6.	Risks:
 A list of the critical project risks, mitigation strategies, and contingency plans.
