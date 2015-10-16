@@ -28,7 +28,11 @@ High-level technical architecture being followed, and, if appropriate, any alter
 ####Risks:
 The major risk in this project is running out of time. There are only two weeks to complete this project and all team members are working on other projects as well. This will be mitigated  by keeping the project scope small and manageable.  
  
-The other possible risk in this project is a failure to keep up with deadlines. This risk will be kept to a minimum by frequent use of tools such as Trello, Slack and stand-up meetings to ensure that all team members are on track with their work.  
+The other possible risk in this project is a failure to keep up with deadlines. This risk will be kept to a minimum by frequent use of tools such as Trello, Slack and stand-up meetings to ensure that all team members are on track with their work.   
+
+
+####Software development process:
+The team will be using Disciplined Agile Delivery to complete this project. This will consist of two sprints complete with stand up meetings and sprint retrospectives. In addition to DAD, the team will also incorporate Test Driven Development into the project. Continuous integration will be added as a process in the second sprint. 
 
 ####Other Project Details:
 
@@ -43,6 +47,6 @@ Team member and leader may swap for the second sprint if it feels like it’s ne
 The team plans to communicate via slack for general communication with a Trello board available to keep track of what each person is working on and when they complete it as well as when it’s due. Face to face meetings will take place during the tutorials on friday of each week to complete the sprint retrospective and to designate tasks in the product backlog for the next weeks sprint.
 
 7.	Assumptions:
-A list of key assumptions and decisions (if applicable).
-8.	Software development process:
-An indication of the process being followed (if applicable).
+A list of key assumptions and decisions (if applicable).  
+
+
