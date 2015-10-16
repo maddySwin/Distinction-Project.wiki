@@ -25,8 +25,11 @@ High-level technical architecture being followed, and, if appropriate, any alter
 * Sprint 2 is one week long (week 12), expected completion date is 30/10/15
 * Product at the end of sprint 2 will be considered the final product, therefore final release date is the 30/10/15
 
-6.	Risks:
-A list of the critical project risks, mitigation strategies, and contingency plans.
+####Risks:
+The major risk in this project is running out of time. There are only two weeks to complete this project and all team members are working on other projects as well. This will be mitigated  by keeping the project scope small and manageable.  
+ 
+The other possible risk in this project is a failure to keep up with deadlines. This risk will be kept to a minimum by frequent use of tools such as Trello, Slack and stand-up meetings to ensure that all team members are on track with their work.  
+
 7.	Assumptions:
 A list of key assumptions and decisions (if applicable).
 8.	Software development process:
