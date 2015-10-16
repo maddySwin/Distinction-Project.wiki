@@ -19,8 +19,12 @@ High-level technical architecture being followed, and, if appropriate, any alter
 + The interface shall let users work towards milestones/goals
 + The interface shall have a login to allow users access to the app/their profile
 
-5.	Release plan:
-The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+####Release Plan:
++ Two sprints, therefore at least two major/milestone iterations
++ Sprint 1 is one week long (week 11), expected completion date is 23/10/15
++ Sprint 2 is one week long (week 12), expected completion date is 30/10/15
++ Product at the end of sprint 2 will be considered the final product, therefore final release date is the 30/10/15
+
 6.	Risks:
 A list of the critical project risks, mitigation strategies, and contingency plans.
 7.	Assumptions:
