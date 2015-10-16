@@ -1,5 +1,8 @@
 1.	Executive Summary
-2.	Problem: 
+
+##Problem: 
+The problem being addressed by our project is the difficulty of going and getting exercise without having anybody to exercise with. If you want to find someone to exercise with, outside of friends, there is currently no easy way to get in touch with like-minded people in order to organise runs in the park, trips to the gym, teams for group sports, etc. 
+
 The business problem that is being addressed and the value to your organization of doing so. 
 3.	Initial architecture: 
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
