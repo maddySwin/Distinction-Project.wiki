@@ -5,8 +5,20 @@ The problem being addressed by our project is the difficulty of going and gettin
 
 3.	Initial architecture: 
 High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
-4.	Scope/initial requirements: 
-A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
+
+####Scope/initial requirements: 
++ The interface shall have a search function
++ The user shall be able to specify the activity they want to participate in
++ The user shall be able to specify the number of people they want
++ The interface shall have a chat feature enabling users to contact each other
++ The interface shall save the history of users’ interactions
++ The user shall be able to create a profile page/way to edit their details
++ The user shall be able to specify a location
++ The user shall be able to notify users in the area that they are, for example,  going to the gym today.
++ The interface shall have a list of nearby recreation facilities
++ The interface shall let users work towards milestones/goals
++ The interface shall have a login to allow users access to the app/their profile
+
 5.	Release plan:
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 6.	Risks:
