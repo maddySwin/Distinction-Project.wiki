@@ -1,10 +1,15 @@
-1.	Executive Summary
+####Executive Summary
+The purpose of this report is to outline the approach that will be used to develop an exercise club web app. This approach was developed in consultation with the team members involved in the project. The following key conclusions were reached:
++ the project will be developed to allow people to easily find others to exercise with
++ the release will consist of two iterations with an expected completion date of 30/10/2015
++ the team project will be developed in C# using Disciplined Agile Delivery, Test Driven Development and Continuous Integration
+
 
 ####Problem: 
 The problem being addressed by our project is the difficulty of going and getting exercise without having anybody to exercise with. If you want to find someone to exercise with, outside of friends, there is currently no easy way to get in touch with like-minded people in order to organise runs in the park, trips to the gym, teams for group sports, etc. 
 
-3.	Initial architecture: 
-High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen. 
+####Initial architecture: 
+The solution will implement an object oriented client server architecture. It will use C# as the main development language for client side interfacing. Due to the nature of the development approach chosen no high level architecture will be specified other than to state that the project will be using test-driven development.
 
 ####Scope/initial requirements: 
 + The interface shall have a search function
@@ -28,7 +33,12 @@ High-level technical architecture being followed, and, if appropriate, any alter
 ####Risks:
 The major risk in this project is running out of time. There are only two weeks to complete this project and all team members are working on other projects as well. This will be mitigated  by keeping the project scope small and manageable.  
  
-The other possible risk in this project is a failure to keep up with deadlines. This risk will be kept to a minimum by frequent use of tools such as Trello, Slack and stand-up meetings to ensure that all team members are on track with their work.   
+The other possible risk in this project is a failure to keep up with deadlines. This risk will be kept to a minimum by frequent use of tools such as Trello, Slack and stand-up meetings to ensure that all team members are on track with their work.  
+
+####Assumptions  
++ The solution will be rolled out to multiple platforms once initial design is proven feasible.
++ The solution will obtain some form of server environment to interface with the client side applications.
+ 
 
 
 ####Software development process:
@@ -45,8 +55,6 @@ Team member and leader may swap for the second sprint if it feels like it’s ne
 
 **Team communication:**
 The team plans to communicate via slack for general communication with a Trello board available to keep track of what each person is working on and when they complete it as well as when it’s due. Face to face meetings will take place during the tutorials on friday of each week to complete the sprint retrospective and to designate tasks in the product backlog for the next weeks sprint.
-
-7.	Assumptions:
-A list of key assumptions and decisions (if applicable).  
+ 
 
 
